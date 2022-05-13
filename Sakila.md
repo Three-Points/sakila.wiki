@@ -1,5 +1,3 @@
-# Sakila
-
 > MySQL database example
 
 ![MySQL](https://img.shields.io/badge/v8.X-ECEFF4?style=for-the-badge&logo=MySQL)
