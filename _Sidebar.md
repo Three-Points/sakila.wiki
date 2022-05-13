@@ -1,0 +1,2 @@
+- [Home](https://github.com/Three-Points/sakila/wiki/Home)
+- [Project](https://github.com/Three-Points/sakila/wiki/Sakila-DB-Diagraming)
